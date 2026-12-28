@@ -6,6 +6,10 @@ Total hours so far: 28.2
 - [x] I have a 3D printer or will be getting one before January 21st
 ___
 
+
+<br></br>
+
+
 ## December 22th: Started the FDM frame
 
 
@@ -14,7 +18,11 @@ First started the CAD in Fusion(360) by Autodesk and got the 2020 extrusions out
 Oki so today I just finished the rough frame and gantry of the idk printer and it looks AMAZING!! ![image02](image02.png) So then I did a lil colors and now i'm adding the Nema 17 steppers and Z-axis screws! YAY! I also just added the first 2020 extrusion and it looks good!!! YAY! Already moving fast! ![image03](image03.png)
 
 **Time spent: 4.25h in 2 sessions over the day**
-___
+
+
+<br></br>
+<br></br>
+
 
 ## December 22th: Started the SLA frame
 
@@ -67,5 +75,10 @@ So....I forgot to journal lol so here ya go... I changed from a FDM core-xy to a
 Okay so first I wanted to make sure that the z axis has no wobble or turn as it is the only axis on a SLA printer (img here!!) Now that that was done I added mounting holes on the front for no reason idk why I did as the support extrusion has to go on the back?...well idk it may be for the linear rail but my brain is fried to I'm gonna go to bed and here are some images for this! ty! (various images.)
 
 **Time spent: 8.5h over 5-ish sessions over 2 days.**
+
+
+<br></br>
+<br></br>
+
 
 
