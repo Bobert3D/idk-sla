@@ -1,7 +1,7 @@
 
 Made by: @bobert3d
 Repository link: https://github.com/bobert3d/idk-sla
-Total hours so far: 28.7
+Total hours so far: 32.95
 
 - [x] I have a 3D printer or will be getting one before January 21st
 ___
@@ -49,4 +49,10 @@ Okay so first I wanted to make sure that the z axis has no wobble or turn as it 
 
 **Time spent: 8.5h over 5-ish sessions over 2 days.**
 
+## December 27th: Added the build plate
 
+Yeah yeah I know all these start with okay or smth like that but here's a change lol, so the build plate is my custom design lol and I wanted it to look cool and be functional so I went with a revised dovetail design with a dual side cut at pictured below. ![cool dual dovetail mount](https://cdn.hackclub.com/01a2bdc9-e8ec-7bee-8a78-47d4e80542aa/Screenshot%202026-12-28%2010.52.42%20AM.png)
+Along with that I took inspiration from the Anycubic Photon P1/S quick release design and started my weird design that uses only a pogo pin and a round lever release! ![quick release system](https://cdn.hackclub.com/01a2bdd9-12fb-7e5a-9fc6-24614eb6058a/image.png)
+So that's all for this and ty! I'm almost ready to ship!!!! yayayay!
+
+**Time spent: 4.25h over 1-ish sessions over the day**
