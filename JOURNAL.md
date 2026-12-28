@@ -22,7 +22,11 @@ So....I forgot to journal lol so here ya go... I changed from a FDM core-xy to a
 
 
 **Time spent: 6.5h in 2-ish sessions over the day**
-___
+
+
+<br></br>
+<br></br>
+
 
 ## December 24/25th: Started the SLA frame
 
@@ -37,6 +41,10 @@ ___
 **Time spent: 9h in 3 sessions over the day**
 
 
+<br></br>
+<br></br>
+
+
 ## December 24/25th: Started the SLA frame
 
 1. CAD
@@ -48,6 +56,11 @@ ___
 - Now that all of the general stuff is done I more or less finished the BOM (img here) it is time to check prices adjust and find parts! While I was doing that I found that my LDO from Ti is OOS until at least
 
 **Time spent: 5.5h in 3-ish sessions over the day**
+
+
+<br></br>
+<br></br>
+
 
 ## December 25/26th: Upgraded the Z-pole
 
